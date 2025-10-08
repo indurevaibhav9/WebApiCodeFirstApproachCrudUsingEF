@@ -1,0 +1,6 @@
+@WebApiCodeFirstApproachCrudUsingEF_HostAddress = http://localhost:5283
+
+GET {{WebApiCodeFirstApproachCrudUsingEF_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
