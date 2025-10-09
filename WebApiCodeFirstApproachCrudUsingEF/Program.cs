@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using WebApiCodeFirstApproachCrudUsingEF.Data;
-
+using WebApiCodeFirstApproachCrudUsingEF.Repositories;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -12,6 +12,7 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddDbContext<AppDbContext>(Options =>
 Options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"))
 );
+builder.Services.AddScoped<IProductRepository, ProductRepository>();
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
